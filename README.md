@@ -95,24 +95,16 @@ My journey of learning Data Structures & Algorithms with C++, including implemen
 
 
 ---
-
 <h2>🔥 Coding Streak</h2>
 
 <p align="center">
   <img
-   src="https://streak-stats.demolab.com?user=Ayushk373&theme=tokyonight&hide_border=true&v=2"
+    src="https://streak-stats.demolab.com/?user=Ayushk373&theme=tokyonight&hide_border=true"
     alt="Ayush's GitHub Streak"
   />
 </p>
+
 ---
-
-# 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ayushk373&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" />
-
-</div>
 
 ---
 
