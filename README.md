@@ -170,6 +170,14 @@ Projects               █████░░░░░  50%
 
 🔴 **Email:** `ayushkhude373@gmail.com`
 
+## 🌐 My Portfolio
+
+<p align="center">
+  <a href="https://ayushk373.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Portfolio">
+  </a>
+</p>
+
 </div>
 
 ---
